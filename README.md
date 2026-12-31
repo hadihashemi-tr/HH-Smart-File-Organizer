@@ -25,6 +25,21 @@ HH Smart File Organizer is a free Windows desktop application that automatically
 - English and Turkish language support
 - Remembered folder preferences and window settings
 
+### Screenshots
+
+| Light theme | Dark theme |
+| --- | --- |
+| ![Light theme](screenshots/en/01-Light-Theme.png) | ![Dark theme](screenshots/en/02-Dark-Theme.png) |
+
+<details>
+<summary>More screenshots</summary>
+
+| Operation preview | Settings | Operation log |
+| --- | --- | --- |
+| ![Operation preview](screenshots/en/03-Operation-Preview.png) | ![Settings](screenshots/en/04-Settings.png) | ![Operation log](screenshots/en/05-Operation-Log.png) |
+
+</details>
+
 ### Requirements
 
 Windows 11, x64. No separate .NET installation or internet connection is required for file organization.
@@ -47,6 +62,21 @@ HH Smart File Organizer, dosyalarınızı türlerine göre otomatik olarak kateg
 - Açık, koyu ve sistem temaları
 - Türkçe ve İngilizce dil desteği
 - Klasör tercihlerinin ve pencere ayarlarının hatırlanması
+
+### Ekran görüntüleri
+
+| Açık tema | Koyu tema |
+| --- | --- |
+| ![Açık tema](screenshots/tr/01-Acik-Tema.png) | ![Koyu tema](screenshots/tr/02-Koyu-Tema.png) |
+
+<details>
+<summary>Diğer ekran görüntüleri</summary>
+
+| İşlem önizlemesi | Ayarlar | İşlem günlüğü |
+| --- | --- | --- |
+| ![İşlem önizlemesi](screenshots/tr/03-Islem-Onizlemesi.png) | ![Ayarlar](screenshots/tr/04-Ayarlar.png) | ![İşlem günlüğü](screenshots/tr/05-Islem-Gunlugu.png) |
+
+</details>
 
 ### Sistem gereksinimleri
 
