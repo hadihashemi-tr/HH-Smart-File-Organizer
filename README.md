@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo.png" width="120" alt="HH Smart File Organizer logo"></p>
+
 # HH Smart File Organizer
 
 **Free · Ad-free · Offline · Windows**
